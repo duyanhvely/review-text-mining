@@ -1,0 +1,11 @@
+aspect,n_reviews,missed_if_mentioned,missed_if_not
+taste,310,0.15,0.21
+price,150,0.17,0.18
+packaging_delivery,134,0.14,0.19
+quality_freshness,71,0.21,0.17
+quantity_size,69,0.19,0.18
+health_ingredients,116,0.14,0.19
+service_refund,48,0.04,0.19
+effectiveness,45,0.22,0.17
+origin_safety,32,0.16,0.18
+gift_service,23,0.04,0.18

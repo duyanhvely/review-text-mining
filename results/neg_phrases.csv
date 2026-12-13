@@ -1,0 +1,633 @@
+phrase,neg_count,pos_count,ratio
+paper,19,0,20.0
+fda,19,0,20.0
+coupons,17,0,18.0
+garbage,48,2,16.3
+menadione,15,0,16.0
+response,29,1,15.0
+disappointment,28,1,14.5
+shame,24,1,12.5
+mistakes,11,0,12.0
+sawdust,11,0,12.0
+positive reviews,11,0,12.0
+bugs,11,0,12.0
+tasteless,11,0,12.0
+refund,45,3,11.5
+slaughterhouse leftovers,10,0,11.0
+real food,21,1,11.0
+down,10,0,11.0
+papers,10,0,11.0
+real ingredients,10,0,11.0
+different brand,10,0,11.0
+fine print,10,0,11.0
+trash,32,2,11.0
+awful,10,0,11.0
+mistake,29,2,10.0
+bad batch,28,2,9.7
+crap,17,1,9.0
+same thing,33,3,8.5
+high hopes,15,1,8.0
+customers,22,2,7.7
+bean,14,1,7.5
+evo,21,2,7.3
+bone,13,1,7.0
+halo,13,1,7.0
+quality control,13,1,7.0
+changes,13,1,7.0
+ball,19,2,6.7
+waste,58,8,6.6
+hell,12,1,6.5
+companies,12,1,6.5
+new formula,12,1,6.5
+cardboard,18,2,6.3
+guess,18,2,6.3
+science diet,36,5,6.2
+stale,24,3,6.2
+human consumption,11,1,6.0
+customer,11,1,6.0
+rock,11,1,6.0
+benefit,11,1,6.0
+nobody,11,1,6.0
+do not,11,1,6.0
+warehouse,11,1,6.0
+did,16,2,5.7
+poor quality,10,1,5.5
+trap,10,1,5.5
+blood,10,1,5.5
+sorry,26,4,5.4
+description,57,10,5.3
+china,64,12,5.0
+yuck,14,2,5.0
+total,18,3,4.8
+beware,23,4,4.8
+shelf,23,4,4.8
+watery,13,2,4.7
+seal,13,2,4.7
+email,13,2,4.7
+error,13,2,4.7
+supplier,13,2,4.7
+little flavor,13,2,4.7
+do,13,2,4.7
+label,50,10,4.6
+earth,22,4,4.6
+throat,17,3,4.5
+but,17,3,4.5
+money,220,49,4.4
+product description,21,4,4.4
+rocks,12,2,4.3
+manufacturer,25,5,4.3
+rope,12,2,4.3
+artificial sweetener,12,2,4.3
+kettle chips,12,2,4.3
+luck,16,3,4.2
+look,24,5,4.2
+may,16,3,4.2
+crumbs,16,3,4.2
+effect,16,3,4.2
+not,75,18,4.0
+replacement,15,3,4.0
+same product,15,3,4.0
+ingredient list,23,5,4.0
+aspartame,15,3,4.0
+extract,11,2,4.0
+worth,15,3,4.0
+company,148,37,3.9
+website,30,7,3.9
+ground,22,5,3.8
+earl grey,14,3,3.8
+sticks,18,4,3.8
+past,22,5,3.8
+country,14,3,3.8
+entire life,10,2,3.7
+bpa,10,2,3.7
+rooibos,10,2,3.7
+shampoo,25,6,3.7
+sucralose,10,2,3.7
+info,10,2,3.7
+returns,10,2,3.7
+issue,31,8,3.6
+desk,24,6,3.6
+contents,17,4,3.6
+bland,28,7,3.6
+thought,17,4,3.6
+few hours,13,3,3.5
+concentrate,13,3,3.5
+orders,16,4,3.4
+formula,47,13,3.4
+needless,16,4,3.4
+reviews,89,26,3.3
+back,25,7,3.2
+sip,12,3,3.2
+consumers,12,3,3.2
+chemicals,15,4,3.2
+stick,18,5,3.2
+picture,51,16,3.1
+customer service,32,10,3.0
+adult,11,3,3.0
+good ingredients,11,3,3.0
+complaint,11,3,3.0
+corn syrup,14,4,3.0
+artificial sweeteners,11,3,3.0
+vanilla flavor,11,3,3.0
+first,39,13,2.9
+middle,22,7,2.9
+name,43,14,2.9
+plastic,22,7,2.9
+stevia,31,10,2.9
+innova,16,5,2.8
+ingredients list,13,4,2.8
+wrapper,13,4,2.8
+site,16,5,2.8
+today,33,11,2.8
+rancid,10,3,2.8
+pet store,13,4,2.8
+information,16,5,2.8
+carrots,10,3,2.8
+instant coffee,23,8,2.7
+packages,31,11,2.7
+ounces,39,14,2.7
+drink,55,20,2.7
+jars,18,6,2.7
+fault,15,5,2.7
+jerky,40,15,2.6
+favor,17,6,2.6
+rest,81,31,2.6
+bitter aftertaste,12,4,2.6
+other reviews,22,8,2.6
+color,52,19,2.6
+lack,17,6,2.6
+never,17,6,2.6
+good reviews,14,5,2.5
+shipment,29,11,2.5
+percent,14,5,2.5
+floor,27,10,2.5
+expiration date,41,16,2.5
+tongue,19,7,2.5
+figure,11,4,2.4
+please,35,14,2.4
+machine,30,12,2.4
+pictures,11,4,2.4
+piece,28,11,2.4
+cents,21,8,2.4
+words,11,4,2.4
+idea,43,17,2.4
+rating,11,4,2.4
+bitter taste,13,5,2.3
+seller,54,23,2.3
+pet,23,10,2.2
+..,17,7,2.2
+warning,12,5,2.2
+products,104,46,2.2
+pamela,10,4,2.2
+purchase,40,18,2.2
+rate,19,8,2.2
+iams,10,4,2.2
+so,10,4,2.2
+plants,10,4,2.2
+peas,12,5,2.2
+regular coffee,12,5,2.2
+soda,24,11,2.1
+newman,30,14,2.1
+boxes,74,34,2.1
+hair,61,28,2.1
+update,18,8,2.1
+seconds,18,8,2.1
+tea bags,27,13,2.0
+nothing,163,80,2.0
+hope,13,6,2.0
+first ingredient,13,6,2.0
+bars,72,35,2.0
+smell,61,30,2.0
+date,37,18,2.0
+advice,11,5,2.0
+concern,11,5,2.0
+zico,13,6,2.0
+soap,17,8,2.0
+dollars,23,11,2.0
+mango,15,7,2.0
+online,17,8,2.0
+%,105,54,1.9
+ingredients,152,79,1.9
+ingredient,25,13,1.9
+use,42,22,1.9
+few weeks,16,8,1.9
+aftertaste,24,12,1.9
+vinegar,20,10,1.9
+packs,29,15,1.9
+bought,16,8,1.9
+experience,30,15,1.9
+canidae,22,11,1.9
+results,26,13,1.9
+symptoms,14,7,1.9
+ounce,15,8,1.8
+oz,65,35,1.8
+hard,10,5,1.8
+bottle,75,42,1.8
+thick,13,7,1.8
+hill,13,7,1.8
+servings,24,13,1.8
+times,77,42,1.8
+weeks,63,35,1.8
+packaging,80,44,1.8
+inside,15,8,1.8
+opinion,43,24,1.8
+lid,15,8,1.8
+flavoring,10,5,1.8
+star,41,23,1.8
+lb,17,9,1.8
+vendor,15,8,1.8
+dates,10,5,1.8
+word,15,8,1.8
+pill,10,5,1.8
+light,13,7,1.8
+weruva,10,5,1.8
+ok,13,7,1.8
+cans,74,42,1.7
+brand,131,76,1.7
+review,79,46,1.7
+supermarket,18,10,1.7
+bunch,33,19,1.7
+research,37,22,1.7
+air,19,11,1.7
+batch,19,11,1.7
+search,19,11,1.7
+attention,16,9,1.7
+front,18,10,1.7
+process,11,6,1.7
+grounds,14,8,1.7
+people,145,92,1.6
+mouth,79,50,1.6
+bottles,38,24,1.6
+friskies,10,6,1.6
+plenty,18,11,1.6
+beginning,13,8,1.6
+blue,10,6,1.6
+black tea,17,10,1.6
+licorice,18,11,1.6
+drinks,15,9,1.6
+mess,17,10,1.6
+point,38,23,1.6
+sort,32,19,1.6
+someone,59,37,1.6
+container,32,20,1.6
+sweetener,23,14,1.6
+directions,30,19,1.6
+costco,17,10,1.6
+boy,12,7,1.6
+lots,45,27,1.6
+liquid,13,8,1.6
+chews,12,7,1.6
+walmart,15,9,1.6
+diarrhea,15,9,1.6
+packets,22,13,1.6
+web site,10,6,1.6
+plant,10,6,1.6
+example,12,7,1.6
+timothy,10,6,1.6
+package,144,95,1.5
+containers,11,7,1.5
+bottom,39,25,1.5
+problem,90,58,1.5
+shipping,51,34,1.5
+pieces,49,32,1.5
+bags,118,76,1.5
+box,244,164,1.5
+powder,29,19,1.5
+reason,54,35,1.5
+good deal,15,10,1.5
+flavored coffee,11,7,1.5
+instructions,26,17,1.5
+other reviewers,18,12,1.5
+too,16,10,1.5
+pasta,24,16,1.5
+cookie,34,22,1.5
+first cup,11,7,1.5
+best,17,11,1.5
+liver,11,7,1.5
+cake,21,14,1.5
+health benefits,11,7,1.5
+many years,11,7,1.5
+citric acid,11,7,1.5
+sugar,145,104,1.4
+kind,98,69,1.4
+taste,466,344,1.4
+kit,10,7,1.4
+cheese,24,17,1.4
+],19,13,1.4
+pods,42,29,1.4
+recipe,38,27,1.4
+tuna,12,8,1.4
+splenda,25,17,1.4
+toy,26,19,1.4
+few days,26,19,1.4
+bitter,13,9,1.4
+option,14,10,1.4
+cause,13,9,1.4
+moisture,10,7,1.4
+first bite,10,7,1.4
+heart,10,7,1.4
+glass,20,14,1.4
+okay,12,8,1.4
+fish,10,7,1.4
+was,14,10,1.4
+vanilla,26,20,1.3
+apple,11,8,1.3
+food,379,284,1.3
+amount,54,40,1.3
+first time,47,36,1.3
+anyone,75,57,1.3
+cat,98,75,1.3
+note,19,14,1.3
+cat food,23,18,1.3
+vitamins,24,18,1.3
+oil,48,38,1.3
+dog,239,189,1.3
+addition,23,18,1.3
+[,20,15,1.3
+popcorn,23,17,1.3
+ginger,21,16,1.3
+packet,30,23,1.3
+only thing,22,17,1.3
+next time,22,17,1.3
+candies,15,11,1.3
+preservatives,12,9,1.3
+change,23,17,1.3
+same time,12,9,1.3
+different flavors,11,8,1.3
+beef jerky,12,9,1.3
+coffee,440,368,1.2
+cats,120,103,1.2
+chance,27,23,1.2
+bag,230,196,1.2
+this,11,9,1.2
+stuff,168,135,1.2
+hours,39,31,1.2
+end,34,27,1.2
+vet,56,46,1.2
+cinnamon,21,17,1.2
+eyes,14,11,1.2
+k-cup,17,14,1.2
+grain,17,14,1.2
+pan,14,11,1.2
+good thing,15,12,1.2
+peanuts,23,19,1.2
+bite,17,14,1.2
+days,66,54,1.2
+cost,55,46,1.2
+texture,72,60,1.2
+folks,14,11,1.2
+buying,11,9,1.2
+brewing,14,12,1.2
+corn,28,23,1.2
+mine,31,25,1.2
+guests,11,9,1.2
+only reason,10,8,1.2
+matter,30,25,1.2
+sense,14,12,1.2
+k-cups,43,37,1.2
+noodles,34,28,1.2
+good quality,10,8,1.2
+cases,14,12,1.2
+syrup,17,14,1.2
+salmon,11,9,1.2
+state,11,9,1.2
+florida,10,8,1.2
+quality,74,67,1.1
+stars,73,68,1.1
+store,71,63,1.1
+coconut water,16,14,1.1
+mother,19,18,1.1
+kinds,15,13,1.1
+list,19,18,1.1
+half,68,59,1.1
+fact,91,80,1.1
+well,31,28,1.1
+pack,103,98,1.1
+nuts,37,33,1.1
+chewy,11,10,1.1
+future,20,18,1.1
+comparison,13,12,1.1
+usa,15,13,1.1
+case,92,87,1.1
+just,31,27,1.1
+face,15,14,1.1
+combination,19,17,1.1
+jar,26,23,1.1
+plain,15,13,1.1
+big fan,23,20,1.1
+result,17,16,1.1
+bread,22,20,1.1
+baby,31,28,1.1
+trouble,18,17,1.1
+diet,22,20,1.1
+office,15,14,1.1
+moist,11,10,1.1
+dark,11,10,1.1
+juice,15,15,1.0
+grams,22,22,1.0
+flavor,330,345,1.0
+beef,10,10,1.0
+cup,147,144,1.0
+top,40,42,1.0
+water,154,157,1.0
+gift,27,27,1.0
+chips,96,97,1.0
+green tea,29,29,1.0
+side,17,17,1.0
+local store,14,14,1.0
+type,24,24,1.0
+aroma,32,31,1.0
+<,32,31,1.0
+market,29,30,1.0
+chocolate,62,62,1.0
+fan,26,27,1.0
+chunks,10,10,1.0
+sale,29,28,1.0
+filling,10,10,1.0
+version,15,15,1.0
+meal,20,20,1.0
+stomach,14,14,1.0
+right,12,12,1.0
+french roast,10,10,1.0
+flour,18,18,1.0
+candy,37,40,0.9
+dogs,183,193,0.9
+soy,14,16,0.9
+meat,30,32,0.9
+source,13,14,0.9
+protein,43,48,0.9
+treats,115,126,0.9
+while,43,49,0.9
+tastes,39,44,0.9
+other brands,33,36,0.9
+terms,12,13,0.9
+year,88,96,0.9
+tea,251,274,0.9
+issues,13,15,0.9
+hard time,11,12,0.9
+line,15,17,0.9
+order,211,223,0.9
+sodium,16,17,0.9
+dog food,36,41,0.9
+couple,52,56,0.9
+wheat,14,16,0.9
+hour,16,18,0.9
+salty,21,23,0.9
+mind,22,24,0.9
+cookies,72,78,0.9
+person,20,22,0.9
+cups,41,44,0.9
+cocoa,12,13,0.9
+keurig,26,30,0.9
+pod,11,13,0.9
+seeds,21,24,0.9
+coconut,22,24,0.9
+few months,12,13,0.9
+week,47,51,0.9
+caramel,11,12,0.9
+pounds,18,20,0.9
+sea salt,11,12,0.9
+whole foods,18,19,0.9
+sweetness,19,22,0.9
+msg,12,14,0.9
+ton,11,12,0.9
+taste buds,11,12,0.9
+local grocery store,13,14,0.9
+minutes,48,56,0.9
+none,34,36,0.9
+head,10,11,0.9
+very,15,17,0.9
+espresso,13,15,0.9
+summer,10,11,0.9
+size,41,53,0.8
+others,66,83,0.8
+price,198,246,0.8
+years,137,171,0.8
+house,44,54,0.8
+beans,35,44,0.8
+deal,20,27,0.8
+ways,11,15,0.8
+http,66,87,0.8
+other flavors,25,32,0.8
+hint,24,31,0.8
+ones,44,53,0.8
+son,38,49,0.8
+children,20,25,0.8
+fruit,32,41,0.8
+good product,12,16,0.8
+variety,28,36,0.8
+hot water,14,19,0.8
+/a >,12,16,0.8
+little bit,16,21,0.8
+go,13,16,0.8
+peanut butter,27,36,0.8
+difference,30,39,0.8
+oatmeal,18,24,0.8
+blend,20,26,0.8
+sauce,39,49,0.8
+reviewer,13,17,0.8
+part,30,38,0.8
+several times,10,13,0.8
+stock,31,41,0.8
+hands,17,22,0.8
+starbucks,20,27,0.8
+butter,16,20,0.8
+alot,14,18,0.8
+strong coffee,11,15,0.8
+internet,11,15,0.8
+choice,18,26,0.7
+us,13,19,0.7
+pets,11,16,0.7
+chicken,41,58,0.7
+coffees,10,15,0.7
+door,18,25,0.7
+wellness,17,24,0.7
+quantity,13,18,0.7
+fillers,10,15,0.7
+energy,19,26,0.7
+honey,29,40,0.7
+href=,64,87,0.7
+try,43,63,0.7
+daughter,28,40,0.7
+cereal,42,63,0.7
+mix,46,71,0.7
+months,59,89,0.7
+shot,10,15,0.7
+serving,13,20,0.7
+number,13,19,0.7
+grocery store,30,42,0.7
+teeth,28,43,0.7
+olive oil,16,23,0.7
+health,16,23,0.7
+veggies,10,14,0.7
+crackers,14,20,0.7
+treat,48,67,0.7
+course,33,47,0.7
+consistency,20,31,0.7
+cream,17,25,0.7
+body,24,36,0.7
+allergies,11,16,0.7
+work,33,49,0.7
+dark chocolate,11,17,0.7
+spices,15,21,0.7
+bulk,22,34,0.7
+iced tea,10,14,0.7
+salt,69,111,0.6
+morning,51,83,0.6
+bowl,33,52,0.6
+dinner,18,29,0.6
+weight,21,36,0.6
+< /a >,12,20,0.6
+almonds,15,26,0.6
+night,20,32,0.6
+delivery,12,20,0.6
+bar,27,47,0.6
+teas,15,26,0.6
+flavors,65,106,0.6
+pound,13,23,0.6
+pouches,13,22,0.6
+minute,12,21,0.6
+kids,46,83,0.6
+month,46,74,0.6
+christmas,14,25,0.6
+friend,24,39,0.6
+brands,12,20,0.6
+gum,21,39,0.6
+foods,27,48,0.6
+soup,23,42,0.6
+world,12,20,0.6
+eggs,14,23,0.6
+chip,10,16,0.6
+amazon.com,16,27,0.6
+calories,51,105,0.5
+life,26,49,0.5
+home,40,89,0.5
+everyone,35,71,0.5
+milk,55,102,0.5
+husband,41,91,0.5
+snack,25,48,0.5
+family,44,85,0.5
+carbs,13,25,0.5
+free shipping,14,28,0.5
+kitchen,11,23,0.5
+convenience,10,20,0.5
+thanks,17,36,0.5
+fat,26,53,0.5
+rice,34,67,0.5
+area,12,25,0.5
+child,11,21,0.5
+place,13,29,0.5
+problems,18,42,0.4
+coconut oil,11,30,0.4
+wife,30,72,0.4
+pot,11,27,0.4
+hand,19,50,0.4
+crunchy,12,34,0.4
+skin,11,31,0.4
+sweet,10,24,0.4
+friends,20,63,0.3
+long time,15,46,0.3
+stores,18,55,0.3
+spicy,10,31,0.3
+great product,10,43,0.2
+subscribe,11,51,0.2
